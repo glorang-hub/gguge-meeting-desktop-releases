@@ -2,7 +2,7 @@
 
 꾸그 선생님이 화면을 공유하면서 다른 프로그램 위에 바로 필기하는 앱입니다. 이 저장소에는 배포 파일만 있습니다.
 
-- **[Windows 내려받기](https://github.com/glorang-hub/gguge-meeting-desktop-releases/releases/latest/download/gguge-meeting-setup.exe)** (설치 파일, 약 110MB, 64비트 Windows)
+- **[Windows 내려받기](https://github.com/glorang-hub/gguge-meeting-desktop-releases/releases/latest/download/gguge-meeting-windows-setup.exe)** (설치 파일, 약 110MB, 64비트 Windows)
 - **[Mac 내려받기: Apple 칩](https://github.com/glorang-hub/gguge-meeting-desktop-releases/releases/latest/download/gguge-meeting-mac-apple.dmg)** (설치 파일, 약 120MB, macOS 13 이상)
 - **[Mac 내려받기: Intel](https://github.com/glorang-hub/gguge-meeting-desktop-releases/releases/latest/download/gguge-meeting-mac-intel.dmg)** (설치 파일, 약 130MB, macOS 13 이상)
 
@@ -10,7 +10,7 @@
 
 ## Windows에 설치하는 방법
 
-1. 받은 `gguge-meeting-setup`을 두 번 클릭합니다. 관리자 권한 없이 설치되고, 끝나면 앱이 켜집니다.
+1. 받은 `gguge-meeting-windows-setup`을 두 번 클릭합니다. 관리자 권한 없이 설치되고, 끝나면 앱이 켜집니다.
 2. 다음부터는 바탕 화면의 `꾸그 미팅`으로 켭니다.
 3. 「Windows의 PC 보호」 창이 나오면 **추가 정보** → **실행**을 누릅니다. 스마트 앱 컨트롤이 막으면 그 PC에서는 아직 쓸 수 없으니 브라우저로 수업해 주세요.
 
