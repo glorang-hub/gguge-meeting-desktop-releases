@@ -3,8 +3,8 @@
 꾸그 선생님이 화면을 공유하면서 다른 프로그램 위에 바로 필기하는 앱입니다. 이 저장소에는 배포 파일만 있습니다.
 
 - **[Windows 내려받기](https://github.com/glorang-hub/gguge-meeting-desktop-releases/releases/latest/download/gguge-meeting-setup.exe)** (설치 파일, 약 110MB, 64비트 Windows)
-- **[Mac 내려받기: Apple 칩](https://github.com/glorang-hub/gguge-meeting-desktop-releases/releases/latest/download/gguge-meeting-mac-arm64.zip)** (압축 파일, 약 120MB, macOS 13 이상)
-- **[Mac 내려받기: Intel](https://github.com/glorang-hub/gguge-meeting-desktop-releases/releases/latest/download/gguge-meeting-mac-x64.zip)** (압축 파일, 약 130MB, macOS 13 이상)
+- **[Mac 내려받기: Apple 칩](https://github.com/glorang-hub/gguge-meeting-desktop-releases/releases/latest/download/gguge-meeting-mac-apple-arm64.zip)** (압축 파일, 약 120MB, macOS 13 이상)
+- **[Mac 내려받기: Intel](https://github.com/glorang-hub/gguge-meeting-desktop-releases/releases/latest/download/gguge-meeting-mac-intel.zip)** (압축 파일, 약 130MB, macOS 13 이상)
 
 어느 Mac인지는 화면 왼쪽 위 사과 메뉴의 **이 Mac에 관하여**에서 봅니다. 「칩」에 Apple이라고 나오면 Apple 칩, 「프로세서」에 Intel이라고 나오면 Intel입니다.
 
