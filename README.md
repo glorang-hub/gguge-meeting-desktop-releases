@@ -3,8 +3,8 @@
 꾸그 선생님이 화면을 공유하면서 다른 프로그램 위에 바로 필기하는 앱입니다. 이 저장소에는 배포 파일만 있습니다.
 
 - **[Windows 내려받기](https://github.com/glorang-hub/gguge-meeting-desktop-releases/releases/latest/download/gguge-meeting-setup.exe)** (설치 파일, 약 110MB, 64비트 Windows)
-- **[Mac 내려받기: Apple 칩](https://github.com/glorang-hub/gguge-meeting-desktop-releases/releases/latest/download/gguge-meeting-mac-apple-arm64.zip)** (압축 파일, 약 120MB, macOS 13 이상)
-- **[Mac 내려받기: Intel](https://github.com/glorang-hub/gguge-meeting-desktop-releases/releases/latest/download/gguge-meeting-mac-intel.zip)** (압축 파일, 약 130MB, macOS 13 이상)
+- **[Mac 내려받기: Apple 칩](https://github.com/glorang-hub/gguge-meeting-desktop-releases/releases/latest/download/gguge-meeting-mac-apple.dmg)** (설치 파일, 약 120MB, macOS 13 이상)
+- **[Mac 내려받기: Intel](https://github.com/glorang-hub/gguge-meeting-desktop-releases/releases/latest/download/gguge-meeting-mac-intel.dmg)** (설치 파일, 약 130MB, macOS 13 이상)
 
 어느 Mac인지는 화면 왼쪽 위 사과 메뉴의 **이 Mac에 관하여**에서 봅니다. 「칩」에 Apple이라고 나오면 Apple 칩, 「프로세서」에 Intel이라고 나오면 Intel입니다.
 
@@ -16,9 +16,10 @@
 
 ## Mac에 설치하는 방법
 
-1. 받은 파일의 압축을 풀고 `꾸그 미팅`을 **응용 프로그램** 폴더로 옮긴 뒤 엽니다.
-2. 카메라와 마이크를 물으면 **허용**을 누릅니다.
-3. 화면 공유는 처음 한 번 따로 허용해야 합니다. 수업 전에 로그인한 뒤 **연습하기**로 들어가 화면을 공유해 보고, 안내대로 허용해 주세요. 허용 목록에 `꾸그 미팅`이 이미 켜져 있으면 예전에 쓰던 시험 앱이니 「−」로 먼저 지웁니다.
+1. 받은 파일을 두 번 클릭하면 설치 창이 열립니다. `꾸그 미팅`을 오른쪽 **응용 프로그램** 폴더로 끌어다 놓습니다.
+2. **응용 프로그램**에서 `꾸그 미팅`을 엽니다.
+3. 카메라와 마이크를 물으면 **허용**을 누릅니다.
+4. 화면 공유는 처음 한 번 따로 허용해야 합니다. 수업 전에 로그인한 뒤 **연습하기**로 들어가 화면을 공유해 보고, 안내대로 허용해 주세요. 허용 목록에 `꾸그 미팅`이 이미 켜져 있으면 예전에 쓰던 시험 앱이니 「−」로 먼저 지웁니다.
 
 ## 수업에 들어가는 방법
 
